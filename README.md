@@ -38,7 +38,6 @@ src
 ├── entity
 ├── security
 ├── dto
-└── exception
 
 ## API Endpoints:-
 --------------------------
